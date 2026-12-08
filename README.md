@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0055-jump-game](https://github.com/vaishnavisulthan849-sudo/LeetCode_java/tree/master/0055-jump-game) |
 | [0063-unique-paths-ii](https://github.com/vaishnavisulthan849-sudo/LeetCode_java/tree/master/0063-unique-paths-ii) |
 | [0066-plus-one](https://github.com/vaishnavisulthan849-sudo/LeetCode_java/tree/master/0066-plus-one) |
+| [0130-surrounded-regions](https://github.com/vaishnavisulthan849-sudo/LeetCode_java/tree/master/0130-surrounded-regions) |
 | [0136-single-number](https://github.com/vaishnavisulthan849-sudo/LeetCode_java/tree/master/0136-single-number) |
 | [0463-island-perimeter](https://github.com/vaishnavisulthan849-sudo/LeetCode_java/tree/master/0463-island-perimeter) |
 | [2433-find-the-original-array-of-prefix-xor](https://github.com/vaishnavisulthan849-sudo/LeetCode_java/tree/master/2433-find-the-original-array-of-prefix-xor) |
@@ -51,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0063-unique-paths-ii](https://github.com/vaishnavisulthan849-sudo/LeetCode_java/tree/master/0063-unique-paths-ii) |
+| [0130-surrounded-regions](https://github.com/vaishnavisulthan849-sudo/LeetCode_java/tree/master/0130-surrounded-regions) |
 | [0463-island-perimeter](https://github.com/vaishnavisulthan849-sudo/LeetCode_java/tree/master/0463-island-perimeter) |
 ## Math
 |  |
@@ -110,9 +112,15 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0130-surrounded-regions](https://github.com/vaishnavisulthan849-sudo/LeetCode_java/tree/master/0130-surrounded-regions) |
 | [0463-island-perimeter](https://github.com/vaishnavisulthan849-sudo/LeetCode_java/tree/master/0463-island-perimeter) |
 ## Breadth-First Search
 |  |
 | ------- |
+| [0130-surrounded-regions](https://github.com/vaishnavisulthan849-sudo/LeetCode_java/tree/master/0130-surrounded-regions) |
 | [0463-island-perimeter](https://github.com/vaishnavisulthan849-sudo/LeetCode_java/tree/master/0463-island-perimeter) |
+## Union-Find
+|  |
+| ------- |
+| [0130-surrounded-regions](https://github.com/vaishnavisulthan849-sudo/LeetCode_java/tree/master/0130-surrounded-regions) |
 <!---LeetCode Topics End-->
