@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/vaishnavisulthan849-sudo/LeetCode_java/tree/master/0066-plus-one) |
 | [0130-surrounded-regions](https://github.com/vaishnavisulthan849-sudo/LeetCode_java/tree/master/0130-surrounded-regions) |
 | [0136-single-number](https://github.com/vaishnavisulthan849-sudo/LeetCode_java/tree/master/0136-single-number) |
+| [0283-move-zeroes](https://github.com/vaishnavisulthan849-sudo/LeetCode_java/tree/master/0283-move-zeroes) |
 | [0463-island-perimeter](https://github.com/vaishnavisulthan849-sudo/LeetCode_java/tree/master/0463-island-perimeter) |
 | [2433-find-the-original-array-of-prefix-xor](https://github.com/vaishnavisulthan849-sudo/LeetCode_java/tree/master/2433-find-the-original-array-of-prefix-xor) |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/vaishnavisulthan849-sudo/LeetCode_java/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
@@ -23,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/vaishnavisulthan849-sudo/LeetCode_java/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/vaishnavisulthan849-sudo/LeetCode_java/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/vaishnavisulthan849-sudo/LeetCode_java/tree/master/0027-remove-element) |
+| [0283-move-zeroes](https://github.com/vaishnavisulthan849-sudo/LeetCode_java/tree/master/0283-move-zeroes) |
 ## Sorting
 |  |
 | ------- |
