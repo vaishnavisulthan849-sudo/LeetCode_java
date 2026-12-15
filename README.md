@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/vaishnavisulthan849-sudo/LeetCode_java/tree/master/0200-number-of-islands) |
 | [0283-move-zeroes](https://github.com/vaishnavisulthan849-sudo/LeetCode_java/tree/master/0283-move-zeroes) |
 | [0463-island-perimeter](https://github.com/vaishnavisulthan849-sudo/LeetCode_java/tree/master/0463-island-perimeter) |
+| [0997-find-the-town-judge](https://github.com/vaishnavisulthan849-sudo/LeetCode_java/tree/master/0997-find-the-town-judge) |
 | [2433-find-the-original-array-of-prefix-xor](https://github.com/vaishnavisulthan849-sudo/LeetCode_java/tree/master/2433-find-the-original-array-of-prefix-xor) |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/vaishnavisulthan849-sudo/LeetCode_java/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
 ## Two Pointers
@@ -92,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0389-find-the-difference](https://github.com/vaishnavisulthan849-sudo/LeetCode_java/tree/master/0389-find-the-difference) |
+| [0997-find-the-town-judge](https://github.com/vaishnavisulthan849-sudo/LeetCode_java/tree/master/0997-find-the-town-judge) |
 ## Counting
 |  |
 | ------- |
@@ -130,4 +132,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0130-surrounded-regions](https://github.com/vaishnavisulthan849-sudo/LeetCode_java/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/vaishnavisulthan849-sudo/LeetCode_java/tree/master/0200-number-of-islands) |
+## Graph Theory
+|  |
+| ------- |
+| [0997-find-the-town-judge](https://github.com/vaishnavisulthan849-sudo/LeetCode_java/tree/master/0997-find-the-town-judge) |
 <!---LeetCode Topics End-->
