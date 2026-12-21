@@ -126,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1484-group-sold-products-by-the-date](https://github.com/vaishnavisulthan849-sudo/LeetCode_java/tree/master/1484-group-sold-products-by-the-date) |
 | [1517-find-users-with-valid-e-mails](https://github.com/vaishnavisulthan849-sudo/LeetCode_java/tree/master/1517-find-users-with-valid-e-mails) |
 | [1633-percentage-of-users-attended-a-contest](https://github.com/vaishnavisulthan849-sudo/LeetCode_java/tree/master/1633-percentage-of-users-attended-a-contest) |
+| [1683-invalid-tweets](https://github.com/vaishnavisulthan849-sudo/LeetCode_java/tree/master/1683-invalid-tweets) |
 | [1757-recyclable-and-low-fat-products](https://github.com/vaishnavisulthan849-sudo/LeetCode_java/tree/master/1757-recyclable-and-low-fat-products) |
 ## Depth-First Search
 |  |
