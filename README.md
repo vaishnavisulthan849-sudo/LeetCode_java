@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/vaishnavisulthan849-sudo/LeetCode_java/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/vaishnavisulthan849-sudo/LeetCode_java/tree/master/0027-remove-element) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/vaishnavisulthan849-sudo/LeetCode_java/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0202-happy-number](https://github.com/vaishnavisulthan849-sudo/LeetCode_java/tree/master/0202-happy-number) |
 | [0283-move-zeroes](https://github.com/vaishnavisulthan849-sudo/LeetCode_java/tree/master/0283-move-zeroes) |
 ## Sorting
 |  |
@@ -66,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/vaishnavisulthan849-sudo/LeetCode_java/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/vaishnavisulthan849-sudo/LeetCode_java/tree/master/0067-add-binary) |
 | [0070-climbing-stairs](https://github.com/vaishnavisulthan849-sudo/LeetCode_java/tree/master/0070-climbing-stairs) |
+| [0202-happy-number](https://github.com/vaishnavisulthan849-sudo/LeetCode_java/tree/master/0202-happy-number) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/vaishnavisulthan849-sudo/LeetCode_java/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 ## String
 |  |
@@ -94,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0202-happy-number](https://github.com/vaishnavisulthan849-sudo/LeetCode_java/tree/master/0202-happy-number) |
 | [0389-find-the-difference](https://github.com/vaishnavisulthan849-sudo/LeetCode_java/tree/master/0389-find-the-difference) |
 | [0997-find-the-town-judge](https://github.com/vaishnavisulthan849-sudo/LeetCode_java/tree/master/0997-find-the-town-judge) |
 ## Counting
@@ -170,4 +173,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/vaishnavisulthan849-sudo/LeetCode_java/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0202-happy-number](https://github.com/vaishnavisulthan849-sudo/LeetCode_java/tree/master/0202-happy-number) |
 <!---LeetCode Topics End-->
